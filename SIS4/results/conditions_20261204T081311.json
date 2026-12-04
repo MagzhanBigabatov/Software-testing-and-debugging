@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-04T08:13:11",
+  "machine": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.7",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "locust": "locust 2.48.0"
+  },
+  "target": "target.py, WORKERS=8, /items 50 ms, /items/[id] 20 ms, /search 200 ms",
+  "workload": "locustfile.py, mix 60/30/10, think time uniform 0.5-1.5 s",
+  "data": "no database; static JSON body of ~40 bytes per response",
+  "run_time_per_level": "120s",
+  "levels": [
+    {
+      "users": 50,
+      "spawn_rate": 10,
+      "wall_seconds": 121.6
+    },
+    {
+      "users": 100,
+      "spawn_rate": 20,
+      "wall_seconds": 121.9
+    },
+    {
+      "users": 150,
+      "spawn_rate": 30,
+      "wall_seconds": 121.6
+    },
+    {
+      "users": 200,
+      "spawn_rate": 40,
+      "wall_seconds": 121.7
+    },
+    {
+      "users": 300,
+      "spawn_rate": 60,
+      "wall_seconds": 121.8
+    }
+  ],
+  "finished": "2026-12-04T08:23:48"
+}
